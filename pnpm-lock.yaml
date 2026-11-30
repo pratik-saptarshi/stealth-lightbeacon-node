@@ -37,8 +37,8 @@ importers:
         specifier: ^1.65.1
         version: 1.65.1
       robots-parser:
-        specifier: ^3.0.1
-        version: 3.0.1
+        specifier: ^3.1.1
+        version: 3.1.1
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -2079,8 +2079,8 @@ packages:
     resolution: {integrity: sha512-XQBQ3I8W1Cge0Seh+6gjj03LbmRFWuoszgK9ooCpwYIrhhoO80pfq4cUkU5DkknwfOfFteRwlZ56PYOGYyFWdg==}
     engines: {node: '>= 4'}
 
-  robots-parser@3.0.1:
-    resolution: {integrity: sha512-s+pyvQeIKIZ0dx5iJiQk1tPLJAWln39+MI5jtM8wnyws+G5azk+dMnMX0qfbqNetKKNgcWWOdi0sfm+FbQbgdQ==}
+  robots-parser@3.1.1:
+    resolution: {integrity: sha512-ltsI9/0CiaaZpnJeLT4vwK86cW1AfSXoBgnQHIaCtBrg4K8UckV7HakNzWfG8UvT2hqwrLZ1YWilWMEiynBg6g==}
     engines: {node: '>=10.0.0'}
 
   run-applescript@7.1.0:
@@ -3881,7 +3881,7 @@ snapshots:
       lighthouse-stack-packs: 1.12.3
       open: 11.0.4
       puppeteer-core: 25.17.0
-      robots-parser: 3.0.1
+      robots-parser: 3.1.1
       speedline-core: 1.4.3
       third-party-web: 0.30.0
       tldts-icann: 7.4.24
@@ -4286,7 +4286,7 @@ snapshots:
 
   retry@0.13.1: {}
 
-  robots-parser@3.0.1: {}
+  robots-parser@3.1.1: {}
 
   run-applescript@7.1.0: {}
 
