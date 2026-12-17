@@ -1,4 +1,4 @@
-FROM node:26.13.1-bookworm
+FROM node:26.15.0-bookworm
 
 RUN npm install -g pnpm@11.4.0
 
