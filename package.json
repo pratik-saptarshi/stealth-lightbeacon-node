@@ -84,9 +84,9 @@
   },
   "devDependencies": {
     "@release-it/conventional-changelog": "^12.0.2",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "release-it": "^20.2.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   },
   "engines": {
