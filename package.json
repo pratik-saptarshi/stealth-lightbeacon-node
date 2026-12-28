@@ -72,14 +72,14 @@
   ],
   "dependencies": {
     "@duckdb/node-api": "2.0.0-r.1",
-    "@lancedb/lancedb": "^0.41.0",
+    "@lancedb/lancedb": "^0.42.1",
     "cheerio": "^1.2.0",
     "commander": "^15.1.0",
     "handlebars": "^4.7.10",
-    "lighthouse": "^13.6.0",
+    "lighthouse": "^13.9.1",
     "ora": "^10.0.0",
-    "playwright-core": "^1.65.1",
-    "robots-parser": "^3.0.1",
+    "playwright-core": "^1.66.1",
+    "robots-parser": "^3.1.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -87,7 +87,7 @@
     "@types/node": "^26.6.6",
     "release-it": "^20.2.1",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": ">=26.13.1 <27"
